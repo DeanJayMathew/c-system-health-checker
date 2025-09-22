@@ -1,0 +1,10 @@
+# Ignore build folder
+build/
+
+# Ignore editor swap files
+*.swp
+*.swo
+
+# Ignore OS-specific files
+.DS_Store
+
